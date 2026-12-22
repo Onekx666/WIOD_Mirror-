@@ -1,0 +1,109 @@
+Table 3.4E. Current-Cost Depreciation of Private Equipment by Industry
+[Billions of dollars]
+"Last Revised on: September 30, 2026"
+Line,,2018,2019,2020,2021,2022,2023,2024,2025
+,,,,,,,,,
+1,"        Private fixed assets",971.0,1011.1,1034.6,1081.6,1177.2,1240.3,1292.5,1372.4
+2,"Agriculture, forestry, fishing, and hunting",44.6,45.2,45.4,47.4,53.1,55.7,56.4,57.7
+3,"    Farms 1",38.4,38.7,38.8,40.7,45.6,48.0,48.8,50.1
+4,"    Forestry, fishing, and related activities",6.2,6.5,6.6,6.8,7.5,7.7,7.6,7.6
+5,Mining,26.3,26.7,25.9,25.4,26.4,27.2,27.2,27.1
+6,"    Oil and gas extraction",7.7,7.9,8.0,7.9,8.0,7.9,7.6,7.3
+7,"    Mining, except oil and gas",6.9,7.0,7.0,7.2,7.8,8.3,8.6,8.8
+8,"    Support activities for mining",11.7,11.8,10.9,10.4,10.7,11.0,11.0,11.0
+9,Utilities,46.8,49.4,52.0,56.6,64.6,69.2,73.2,78.2
+10,"    Electric power",38.7,40.8,42.7,45.9,51.6,54.7,57.5,61.2
+11,"    Natural gas distribution",6.5,7.0,7.6,8.9,10.7,11.8,12.7,13.6
+12,"    Water, sewage, and other systems",1.6,1.7,1.7,1.9,2.3,2.7,3.1,3.4
+13,Construction,38.7,41.0,42.6,44.7,49.6,54.2,57.8,61.8
+14,Manufacturing,168.9,174.1,176.4,182.6,195.4,204.5,210.8,220.0
+15,"    Durable goods",91.3,94.0,94.8,97.8,104.7,110.0,113.7,118.9
+16,"    Wood products",3.2,3.3,3.4,3.6,4.1,4.5,4.8,5.2
+17,"    Nonmetallic mineral products",5.4,5.4,5.5,5.8,6.3,6.6,6.8,7.1
+18,"    Primary metals",7.6,7.9,8.0,8.4,9.0,9.3,9.5,9.8
+19,"    Fabricated metal products",10.8,11.1,11.3,12.0,13.2,13.7,14.2,14.8
+20,"    Machinery",9.8,10.0,10.1,10.4,11.1,11.7,12.1,12.7
+21,"    Computer and electronic products",18.6,18.6,18.5,18.5,19.3,20.3,21.1,22.3
+22,"    Electrical equipment, appliances, and components",3.0,3.1,3.2,3.3,3.6,3.9,4.1,4.3
+23,"    Motor vehicles, bodies and trailers, and parts",19.4,20.1,20.0,20.3,21.5,22.2,22.5,23.1
+24,"    Other transportation equipment",6.2,6.4,6.6,6.8,7.2,7.7,8.0,8.5
+25,"    Furniture and related products",1.4,1.5,1.5,1.7,1.8,1.8,1.8,1.8
+26,"    Miscellaneous manufacturing",6.0,6.4,6.7,7.1,7.7,8.2,8.7,9.2
+27,"        Medical equipment and supplies",4.1,4.5,4.8,5.1,5.6,6.1,6.6,7.0
+28,"        Other manufacturing",1.9,1.9,1.9,2.0,2.1,2.1,2.1,2.2
+29,"    Nondurable goods",77.6,80.1,81.7,84.8,90.6,94.5,97.1,101.2
+30,"        Food and beverage and tobacco products",18.9,19.9,20.5,21.5,23.4,24.8,25.8,27.2
+31,"            Food manufacturing",14.5,15.3,15.8,16.7,18.2,19.4,20.4,21.6
+32,"            Beverage and tobacco product manufacturing",4.4,4.6,4.6,4.8,5.2,5.3,5.4,5.6
+33,"        Textile mills and textile product mills",1.6,1.6,1.6,1.6,1.8,1.9,2.0,2.2
+34,"        Apparel and leather and allied products",0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+35,"        Paper products",8.0,8.1,8.3,8.6,9.1,9.5,9.7,10.0
+36,"        Printing and related support activities",3.1,3.0,2.9,2.9,3.0,2.9,2.9,2.9
+37,"        Petroleum and coal products",12.0,12.6,12.8,13.0,13.5,13.9,14.0,14.2
+38,"        Chemical products",25.4,26.0,26.4,27.5,29.6,31.1,32.2,33.8
+39,"        Plastics and rubber products",8.2,8.4,8.6,9.2,9.7,10.0,10.1,10.4
+40,Wholesale trade,41.5,42.5,42.5,43.5,46.9,49.3,51.4,55.0
+41,"    Durable goods",27.0,27.5,27.2,27.7,29.8,31.3,32.8,35.4
+42,"    Nondurable goods",14.5,15.0,15.3,15.8,17.1,18.0,18.6,19.5
+43,Retail trade,51.9,53.8,56.2,61.3,69.8,75.5,80.1,86.2
+44,"    Motor vehicle and parts dealers",5.6,5.9,6.0,6.1,6.7,7.4,8.2,9.0
+45,"    Food and beverage stores",8.0,8.2,8.4,8.9,9.9,10.5,10.9,11.5
+46,"    General merchandise stores",8.2,8.5,8.7,9.6,11.1,12.0,12.8,14.0
+47,"    Other retail",30.1,31.3,33.1,36.7,42.1,45.5,48.2,51.7
+48,Transportation and warehousing,70.0,73.8,74.5,75.6,81.5,86.1,89.8,93.4
+49,"    Air transportation",16.2,16.5,16.4,16.2,16.8,17.4,17.8,18.6
+50,"    Railroad transportation",4.4,4.3,4.2,4.2,4.3,4.4,4.5,4.6
+51,"    Water transportation",3.5,3.5,3.5,3.6,3.8,4.0,4.1,4.2
+52,"    Truck transportation",23.9,25.5,25.7,26.0,28.6,30.9,32.9,34.1
+53,"    Transit and ground passenger transportation",4.6,5.2,5.5,5.6,5.9,5.8,5.9,5.9
+54,"    Pipeline transportation",6.4,6.5,6.3,6.1,6.4,6.6,6.6,6.6
+55,"    Other transportation and support activities 2",9.0,9.9,10.5,11.1,12.5,13.5,14.4,15.3
+56,"    Warehousing and storage",2.0,2.3,2.5,2.8,3.3,3.5,3.8,4.0
+57,Information,87.5,92.4,96.3,104.0,117.6,129.4,140.8,159.5
+58,"    Publishing industries (includes software)",7.2,7.5,7.4,7.6,9.4,11.5,13.3,15.8
+59,"    Motion picture and sound recording industries",1.5,1.5,1.7,1.9,2.0,2.0,2.0,2.0
+60,"    Broadcasting and telecommunications",55.2,57.2,58.6,60.6,64.6,68.1,72.2,78.5
+61,"    Information and data processing services",23.6,26.2,28.7,33.9,41.6,47.8,53.4,63.1
+62,Finance and insurance,100.5,105.2,107.7,111.9,119.1,120.6,122.4,130.4
+63,"    Federal Reserve banks",0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.3
+64,"    Credit intermediation and related activities",82.9,86.8,88.1,90.1,94.6,94.8,95.3,99.9
+65,"        Depository credit intermediation",15.6,17.4,19.2,21.0,23.5,24.9,26.3,29.5
+66,"        Other intermediation",2.2,2.4,2.5,2.8,3.1,3.3,3.4,4.1
+67,"        Nondepository credit intermediation",65.1,67.0,66.4,66.4,68.1,66.6,65.6,66.3
+68,"    Securities, commodity contracts, and investments",6.3,6.5,6.9,7.9,9.2,10.2,11.0,13.0
+69,"    Insurance carriers and related activities",11.0,11.6,12.3,13.5,14.7,15.0,15.4,16.6
+70,"        Insurance carriers",9.1,9.6,10.2,11.2,12.3,12.5,12.7,13.7
+71,"        Insurance agencies and brokers and related services",1.9,2.0,2.1,2.3,2.4,2.5,2.6,2.9
+72,"    Funds, trusts, and other financial vehicles",0.1,0.1,0.1,0.2,0.3,0.4,0.5,0.6
+73,Real estate and rental and leasing,99.3,104.7,106.3,108.8,115.3,116.9,118.4,122.8
+74,"    Real estate",28.4,30.4,32.3,36.0,40.2,41.1,42.1,44.4
+75,"    Rental and leasing services and lessors of intangible assets 3",70.8,74.3,74.0,72.8,75.2,75.8,76.3,78.4
+76,"Professional, scientific, and technical services",33.2,34.1,35.3,37.7,41.2,43.2,45.0,48.7
+77,"    Legal services",3.0,3.0,2.9,2.9,2.9,2.8,2.7,2.8
+78,"    Computer systems design and related services",6.1,6.1,6.3,7.0,8.0,8.6,9.2,10.9
+79,"    Miscellaneous professional, scientific, and technical services 4",24.1,25.1,26.1,27.7,30.2,31.8,33.1,35.1
+80,Management of companies and enterprises 5,8.9,9.3,9.5,9.9,10.7,11.1,11.5,12.4
+81,Administrative and waste management services,23.1,24.3,25.2,26.6,29.5,31.8,33.9,36.6
+82,"    Administrative and support services",17.9,18.7,19.4,20.4,22.3,24.0,25.5,27.7
+83,"    Waste management and remediation services",5.3,5.6,5.8,6.2,7.1,7.8,8.4,8.9
+84,Educational services,8.1,8.0,8.0,8.4,9.0,9.4,9.8,10.3
+85,Health and social assistance,75.0,78.3,82.0,86.3,91.2,97.1,103.1,108.7
+86,"    Ambulatory health care services",27.0,27.8,28.8,30.5,32.5,34.8,37.0,39.2
+87,"    Hospitals",42.7,45.0,47.6,50.0,52.3,55.8,59.2,62.4
+88,"    Nursing and residential care facilities",3.3,3.3,3.4,3.5,3.8,4.0,4.1,4.4
+89,"    Social assistance",2.0,2.1,2.2,2.3,2.5,2.6,2.7,2.8
+90,"Arts, entertainment, and recreation",10.3,10.7,10.6,10.8,11.9,12.6,13.1,13.8
+91,"    Performing arts, spectator sports, museums, and related activities",3.8,3.8,3.7,3.7,4.0,4.2,4.4,4.6
+92,"    Amusements, gambling, and recreation industries",6.5,6.9,6.9,7.1,7.9,8.4,8.7,9.2
+93,Accommodation and food services,20.0,20.8,21.2,22.2,24.8,26.0,26.5,27.5
+94,"    Accommodation",5.6,6.0,6.1,6.2,6.7,6.9,6.9,7.0
+95,"    Food services and drinking places",14.3,14.8,15.1,15.9,18.1,19.1,19.7,20.5
+96,"Other services, except government",16.4,16.7,17.0,17.9,19.6,20.5,21.1,22.2
+
+Legend/Footnotes
+1. NAICS crop and animal production.
+2. Consists of scenic and sightseeing transportation; transportation support activities; and couriers and messengers.
+"3. Intangible assets include patents, trademarks, and franchise agreements, but not copyrights."
+"4. Consists of accounting, tax preparation, bookkeeping, and payroll services; architectural, engineering, and related services; specialized design services; management, scientific, and technical consulting services; scientific research and development services; advertising and related services; and other professional scientific, and technical services."
+5. Consists of bank and other holding companies.
+Note. Estimates in this table are based on the North American Industry Classification System (NAICS).

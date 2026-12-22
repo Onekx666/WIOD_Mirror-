@@ -1,0 +1,109 @@
+Table 3.5S. Chain-Type Quantity Indexes for Depreciation of Private Structures by Industry
+"[Index numbers, 2017=100]"
+"Last Revised on: September 30, 2026"
+Line,,2018,2019,2020,2021,2022,2023,2024,2025
+,,,,,,,,,
+1,"        Private fixed assets",100.831,101.797,102.798,103.929,104.908,105.509,106.048,106.616
+2,"Agriculture, forestry, fishing, and hunting",100.325,100.233,100.411,100.640,101.035,101.709,102.515,103.332
+3,"    Farms 1",100.288,100.126,100.274,100.545,100.993,101.685,102.497,103.334
+4,"    Forestry, fishing, and related activities",100.884,101.837,102.455,102.058,101.669,102.099,102.835,103.367
+5,Mining,99.149,99.286,98.019,95.777,94.703,94.668,94.643,94.500
+6,"    Oil and gas extraction",99.106,99.192,97.615,94.898,93.411,92.916,92.388,91.776
+7,"    Mining, except oil and gas",100.122,101.078,102.453,103.792,105.614,108.038,110.655,112.757
+8,"    Support activities for mining",98.763,98.876,101.749,105.213,108.562,115.105,122.306,129.152
+9,Utilities,102.175,105.001,108.130,111.008,113.717,117.302,121.918,126.676
+10,"    Electric power",102.684,106.098,109.986,113.635,117.239,122.047,128.080,134.270
+11,"    Natural gas distribution",100.458,101.346,102.011,102.410,102.401,102.298,102.415,102.513
+12,"    Water, sewage, and other systems",100.721,102.103,103.624,105.352,106.560,107.872,109.847,111.952
+13,Construction,99.472,100.430,102.951,104.333,105.183,107.429,110.346,113.200
+14,Manufacturing,100.976,101.871,102.488,102.995,103.394,104.612,107.188,109.787
+15,"    Durable goods",100.661,101.146,101.294,101.479,101.754,102.980,105.540,108.123
+16,"    Wood products",101.093,101.528,101.515,102.119,102.527,103.331,105.361,107.408
+17,"    Nonmetallic mineral products",100.253,99.711,99.485,99.495,99.568,100.618,102.932,105.258
+18,"    Primary metals",100.863,101.958,102.522,101.962,101.799,103.262,106.178,109.123
+19,"    Fabricated metal products",100.838,101.578,102.568,104.091,105.331,107.136,110.498,113.873
+20,"    Machinery",100.444,100.836,101.502,102.474,103.584,105.870,109.809,113.758
+21,"    Computer and electronic products",99.757,99.411,98.400,97.351,96.540,96.643,97.704,98.813
+22,"    Electrical equipment, appliances, and components",99.217,98.656,97.677,96.591,96.206,97.120,99.162,101.203
+23,"    Motor vehicles, bodies and trailers, and parts",103.435,106.039,107.428,109.614,112.135,115.837,121.772,127.722
+24,"    Other transportation equipment",101.070,101.817,102.123,102.007,101.505,101.573,102.573,103.607
+25,"    Furniture and related products",100.829,101.491,102.492,103.763,104.907,106.944,110.323,113.612
+26,"    Miscellaneous manufacturing",99.680,99.852,100.333,100.800,100.823,101.164,102.525,103.903
+27,"        Medical equipment and supplies",100.285,101.517,103.257,104.760,105.703,107.195,110.071,112.934
+28,"        Other manufacturing",98.921,97.760,96.659,95.824,94.690,93.585,93.044,92.555
+29,"    Nondurable goods",101.341,102.706,103.866,104.744,105.287,106.495,109.090,111.706
+30,"        Food and beverage and tobacco products",101.916,103.840,105.576,107.059,107.975,109.737,113.050,116.369
+31,"            Food manufacturing",102.032,104.219,106.296,108.087,109.200,111.243,114.956,118.676
+32,"            Beverage and tobacco product manufacturing",101.394,102.144,102.356,102.457,102.493,102.995,104.527,106.050
+33,"        Textile mills and textile product mills",98.087,96.231,94.363,92.409,90.638,89.403,88.687,88.020
+34,"        Apparel and leather and allied products",97.579,95.186,92.789,90.407,88.059,85.863,83.781,81.740
+35,"        Paper products",99.924,100.256,100.949,100.932,101.020,102.452,105.304,108.179
+36,"        Printing and related support activities",99.710,99.188,98.039,97.123,96.320,95.979,96.506,97.086
+37,"        Petroleum and coal products",101.294,101.834,100.972,99.328,97.758,96.719,96.343,96.028
+38,"        Chemical products",101.762,103.977,106.457,108.873,110.820,113.373,117.762,122.154
+39,"        Plastics and rubber products",102.723,105.167,107.539,109.790,111.052,112.391,115.264,118.171
+40,Wholesale trade,102.493,104.353,105.771,107.492,109.867,112.964,116.206,118.985
+41,"    Durable goods",102.796,104.992,106.297,107.760,109.915,112.633,115.404,117.840
+42,"    Nondurable goods",102.149,103.627,105.173,107.188,109.812,113.336,117.111,120.279
+43,Retail trade,100.402,100.709,100.982,101.213,101.495,102.181,103.057,103.739
+44,"    Motor vehicle and parts dealers",99.232,98.343,97.367,96.237,95.194,94.487,93.892,93.274
+45,"    Food and beverage stores",100.069,99.984,99.615,98.936,98.138,97.734,97.459,97.071
+46,"    General merchandise stores",101.372,102.467,102.847,102.971,103.883,105.621,107.304,108.523
+47,"    Other retail",100.572,101.151,102.064,103.158,104.073,105.261,106.784,108.124
+48,Transportation and warehousing,101.659,103.821,105.868,107.143,108.000,109.102,110.412,111.542
+49,"    Air transportation",103.166,106.561,109.535,112.123,114.497,116.821,119.431,122.439
+50,"    Railroad transportation",100.451,100.823,101.069,101.065,100.904,101.067,101.379,101.571
+51,"    Water transportation",102.284,106.215,109.800,112.806,114.188,113.879,113.440,113.258
+52,"    Truck transportation",100.426,102.292,103.832,104.522,105.662,107.359,108.648,109.204
+53,"    Transit and ground passenger transportation",97.849,95.844,93.952,92.302,91.149,90.470,89.880,89.245
+54,"    Pipeline transportation",102.880,106.663,109.638,110.018,109.679,109.696,109.957,110.141
+55,"    Other transportation and support activities 2",103.295,107.977,114.601,123.649,130.626,135.752,140.730,144.822
+56,"    Warehousing and storage",103.349,107.843,113.455,118.673,123.782,130.743,139.004,146.589
+57,Information,101.017,102.331,103.831,105.387,106.720,107.954,109.217,110.510
+58,"    Publishing industries (includes software)",100.918,101.650,103.126,104.975,105.468,104.623,103.973,103.507
+59,"    Motion picture and sound recording industries",98.985,97.961,96.481,94.484,92.590,90.906,89.455,88.074
+60,"    Broadcasting and telecommunications",99.777,99.213,98.460,97.615,96.582,95.575,94.619,93.653
+61,"    Information and data processing services",118.644,146.409,178.986,213.485,247.534,280.453,312.885,345.837
+62,Finance and insurance,99.943,100.499,101.372,101.642,101.598,101.752,101.952,102.337
+63,"    Federal Reserve banks",98.507,97.104,96.032,95.300,94.482,93.515,92.589,91.790
+64,"    Credit intermediation and related activities",99.990,100.846,102.038,102.361,102.179,102.032,101.926,102.007
+65,"        Depository credit intermediation",100.512,101.960,103.709,104.369,104.443,104.620,104.833,105.256
+66,"        Other intermediation",99.824,100.048,100.297,100.450,100.787,100.883,101.013,101.339
+67,"        Nondepository credit intermediation",97.984,96.653,95.863,94.902,93.611,92.152,90.744,89.440
+68,"    Securities, commodity contracts, and investments",101.204,103.510,105.689,106.474,106.762,107.526,108.391,109.358
+69,"    Insurance carriers and related activities",99.564,99.010,99.044,99.197,98.394,97.138,95.933,94.857
+70,"        Insurance carriers",99.627,99.082,98.943,99.006,98.174,96.759,95.397,94.153
+71,"        Insurance agencies and brokers and related services",99.030,98.400,99.894,100.811,100.263,100.356,100.488,100.830
+72,"    Funds, trusts, and other financial vehicles",97.658,95.322,93.249,92.159,96.134,104.133,112.042,120.603
+73,Real estate and rental and leasing,101.023,101.935,103.219,104.999,106.343,106.668,106.629,106.658
+74,"    Real estate",101.021,101.929,103.210,104.993,106.337,106.660,106.617,106.644
+75,"    Rental and leasing services and lessors of intangible assets 3",102.721,106.531,109.288,109.507,110.251,112.000,114.249,116.290
+76,"Professional, scientific, and technical services",103.718,107.871,111.569,113.986,116.592,120.668,126.170,131.701
+77,"    Legal services",100.889,102.271,103.622,103.743,102.844,101.631,100.465,99.439
+78,"    Computer systems design and related services",101.546,103.259,105.255,107.030,107.701,107.966,108.299,108.846
+79,"    Miscellaneous professional, scientific, and technical services 4",104.601,109.676,114.084,117.007,120.563,126.249,133.862,141.452
+80,Management of companies and enterprises 5,98.969,97.938,96.832,95.708,94.555,93.407,92.442,91.575
+81,Administrative and waste management services,101.138,102.905,104.289,104.751,105.233,106.533,108.328,110.178
+82,"    Administrative and support services",102.845,106.399,108.753,109.615,110.234,111.279,112.583,114.032
+83,"    Waste management and remediation services",99.413,99.363,99.754,99.808,100.150,101.715,104.026,106.295
+84,Educational services,102.273,104.208,105.608,106.518,107.124,107.933,109.133,110.479
+85,Health and social assistance,101.675,103.645,105.758,107.597,109.233,111.031,113.092,115.277
+86,"    Ambulatory health care services",101.647,103.505,105.635,108.077,110.752,113.903,117.348,120.534
+87,"    Hospitals",101.649,103.403,105.139,106.562,107.758,109.205,110.914,112.830
+88,"    Nursing and residential care facilities",102.473,104.703,107.698,111.580,114.245,115.375,116.570,118.297
+89,"    Social assistance",101.058,105.272,109.992,111.343,112.394,113.664,115.327,117.174
+90,"Arts, entertainment, and recreation",104.207,108.451,111.704,113.539,115.328,117.946,120.818,123.746
+91,"    Performing arts, spectator sports, museums, and related activities",102.731,105.472,107.973,110.197,112.221,114.391,116.788,119.292
+92,"    Amusements, gambling, and recreation industries",105.054,110.160,113.845,115.458,117.112,119.990,123.135,126.308
+93,Accommodation and food services,100.713,101.555,101.802,101.004,99.996,99.432,99.091,98.683
+94,"    Accommodation",100.412,100.908,100.516,99.043,97.302,95.780,94.419,93.046
+95,"    Food services and drinking places",101.434,103.107,104.891,105.725,106.380,107.879,109.762,111.506
+96,"Other services, except government",99.804,99.625,99.323,98.880,98.325,97.711,97.280,96.957
+
+Legend/Footnotes
+1. NAICS crop and animal production.
+2. Consists of scenic and sightseeing transportation; transportation support activities; and couriers and messengers.
+"3. Intangible assets include patents, trademarks, and franchise agreements, but not copyrights."
+"4. Consists of accounting, tax preparation, bookkeeping, and payroll services; architectural, engineering, and related services; specialized design services; management, scientific, and technical consulting services; scientific research and development services; advertising and related services; and other professional scientific, and technical services."
+5. Consists of bank and other holding companies.
+Note. Estimates in this table are based on the North American Industry Classification System (NAICS).
